@@ -33,7 +33,7 @@ sequenceDiagram
  V->>D: Compare version and commit
  D-->>U: New version and receipt
  else Rejected, cancelled or stale
- V-->>U: Explain failure; keep working deck
+ V-->>U: Explain failure and keep the working deck
  end
 ```
 
